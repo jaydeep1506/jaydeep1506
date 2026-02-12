@@ -35,8 +35,8 @@
   <td>
     <table>
       <tr>
-          <td><a href="https://www.linkedin.com/in/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="30"/></a></td>
-          <td><a href="https://www.linkedin.com/in/" target="_blank" text-decoration="none">LinkedIn</a></td>
+          <td><a href="https://www.linkedin.com/in" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="30"/></a></td>
+          <td><a href="https://www.linkedin.com/in" target="_blank" text-decoration="none">LinkedIn</a></td>
       </tr>
     </table>
   </td>
