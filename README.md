@@ -1,6 +1,10 @@
+# <h1 align="center">Hi 👋, I'm JAYMEEN VAGHELA</h1>
+###
+<p align="center">
+<h3 align="center">An aspiring full stack developer and computer engineering student<br><br>
+    Behind every great product is a backend that keeps pushing upward.</h3>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/jaydeep__parmar__8/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jaydeep.parmar1506@gmail.com) 
 
 # 💻 Tech Stack:
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
@@ -12,4 +16,45 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=jaydeep1506&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+---
+### Connect with me :
+
+
+<table align="center">
+<tr>
+  <td>
+    <table>
+      <tr>
+          <td><a href="mailto:jaydeep.parmar1506@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="30"/></a></td>
+          <td><a href="mailto:jaydeep.parmar1506@gmail.com" target="_blank" text-decoration="none">Gmail</a></td>
+      </tr>
+    </table>
+  </td>
+  <td>
+    <table>
+      <tr>
+          <td><a href="https://www.linkedin.com/in/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="30"/></a></td>
+          <td><a href="https://www.linkedin.com/in/" target="_blank" text-decoration="none">LinkedIn</a></td>
+      </tr>
+    </table>
+  </td>
+  <td>
+    <table>
+      <tr>
+          <td><a href="https://instagram.com/jaydeep__parmar__8" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" width="30"/></a></td>
+          <td><a href="https://instagram.com/jaydeep__parmar__8 target="_blank" text-decoration="none">Instagram</a></td>
+      </tr>
+    </table>
+  </td>
+  <td>
+    <table>
+      <tr>
+          <td><a href="https://github.com/jaydeep1506" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="30"/></a></td>
+          <td><a href="https://github.com/jaydeep1506" target="_blank" text-decoration="none">Github</a></td>
+      </tr>
+    </table>
+  </td>
+</tr>
+</table>
