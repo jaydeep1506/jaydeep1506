@@ -44,7 +44,7 @@
     <table>
       <tr>
           <td><a href="https://instagram.com/jaydeep__parmar__8" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" width="30"/></a></td>
-          <td><a href="https://instagram.com/jaydeep__parmar__8 target="_blank" text-decoration="none">Instagram</a></td>
+          <td><a href="https://instagram.com/jaydeep__parmar__8" target="_blank" text-decoration="none">Instagram</a></td>
       </tr>
     </table>
   </td>
