@@ -1,4 +1,4 @@
-# <h1 align="center">Hi 👋, I'm JAYMEEN VAGHELA</h1>
+# <h1 align="center">Hi 👋, I'm JAYDEEP PARMAR</h1>
 ###
 <p align="center">
 <h3 align="center">An aspiring full stack developer and computer engineering student<br><br>
